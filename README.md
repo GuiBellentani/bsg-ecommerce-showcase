@@ -110,19 +110,6 @@ flowchart LR
 
 ---
 
-## Demonstração
-
-> Insira abaixo capturas de tela ou GIFs do sistema em funcionamento após subir as imagens na pasta `docs/screenshots/`:
-
-- **Vitrine e Seleção de Variantes (Cor × Tamanho):**
-  `![Vitrine da Loja](docs/screenshots/vitrine.png)`
-- **Checkout Transparente (PIX e Cartão Tokenizado):**
-  `![Checkout Transparente](docs/screenshots/checkout.png)`
-- **Painel Administrativo (Pedidos, Estoque e Etiquetas):**
-  `![Painel Admin](docs/screenshots/admin.png)`
-
----
-
 ## Configuração Local
 
 1. Copie `.env.example` para `backend/.env` e `frontend/.env.local` preenchendo suas credenciais de teste.
